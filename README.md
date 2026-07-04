@@ -219,12 +219,10 @@ GET http://localhost:5000/health
 
 ## 👥 Team
 
-| Name | Student ID |
-|---|---|
-| **Laila Al-Omari** | 2022903105 |
-| **Salsabeel Qura'an** | 2022903114 |
-| **Rowa'a Hatamleh** | 2022903100 |
-| **Noor Shakhatreh** | 2022903084 |
+**Laila Al-Omari**
+**Salsabeel Qura'an**
+**Rowa'a Hatamleh**
+**Noor Shakhatreh**
 
 **Supervisor:** Dr. Alaadeen Al-Hmoud
 **In cooperation with:** JOSWE Pharmaceutical Company — Blistering Production Department (special thanks to Data Analyst Owais Almasri)
