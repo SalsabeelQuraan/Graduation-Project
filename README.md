@@ -269,4 +269,4 @@ GET http://localhost:5000/health
 
 ## 📄 License
 
-This project was prepared as an academic graduation requirement at Yarmouk University in cooperation with JOSWE Pharmaceutical Company. The production data used is proprietary to the company and is not published in this repository.
+This project was prepared as an academic graduation requirement at Yarmouk University in cooperation with JOSWE Pharmaceutical Company & The ICT Association of Jordan - intaj. The production data used is proprietary to the company and is not published in this repository.
